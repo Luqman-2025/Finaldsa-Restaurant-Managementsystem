@@ -1,0 +1,32 @@
+Customer: Husnain
+- Burger: $250.00
+- Cola: $100.00
+- Water: $60.00
+- Pizza: $500.00
+Subtotal: $910.00
+Tax (10%): $91.00
+Total: $1001.00
+----------------------
+Customer: Husnain
+- Burger: $250.00
+- Water: $60.00
+- Pizza: $500.00
+Subtotal: $810.00
+Tax (10%): $81.00
+Total: $891.00
+----------------------
+Customer: Ali
+- Burger: $250.00
+- Water: $60.00
+- Pizza: $500.00
+Subtotal: $810.00
+Tax (10%): $81.00
+Total: $891.00
+----------------------
+Customer: Husnain
+- Water: $60.00
+- Burger: $250.00
+Subtotal: $310.00
+Tax (10%): $31.00
+Total: $341.00
+----------------------
